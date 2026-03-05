@@ -1,0 +1,96 @@
+{
+  "pageTitle": "Our Services",
+  "pageDescription": "Comprehensive remodeling services for Orange County homeowners",
+  "services": [
+    {
+      "id": "kitchen",
+      "title": "Kitchen Remodeling",
+      "description": "Transform your kitchen into the heart of your home. From custom cabinetry and premium countertops to complete layout redesigns, our team delivers stunning kitchens that combine beauty with functionality.",
+      "features": [
+        "Custom cabinetry installation",
+        "Quartz & granite countertops",
+        "Island & peninsula design",
+        "Appliance integration",
+        "Plumbing & electrical work"
+      ],
+      "imageUrl": "assets/images/services/kitchen.jpg",
+      "priceRange": "$25,000 – $85,000",
+      "icon": "countertops"
+    },
+    {
+      "id": "bathroom",
+      "title": "Bathroom Remodeling",
+      "description": "Create your personal retreat with a luxurious bathroom renovation. Whether you want a spa-like master bath or a functional family bathroom, we design and build spaces that elevate your daily routine.",
+      "features": [
+        "Custom tile work & waterproofing",
+        "Vanity & fixture installation",
+        "Walk-in shower design",
+        "Soaking tub installation",
+        "Ventilation & lighting"
+      ],
+      "imageUrl": "assets/images/services/bathroom.jpg",
+      "priceRange": "$12,000 – $45,000",
+      "icon": "bathtub"
+    },
+    {
+      "id": "interior",
+      "title": "Interior Expansions",
+      "description": "Maximize your home's potential with intelligent space planning and room additions. We specialize in open floor plan conversions that remove walls and create flowing, modern living spaces.",
+      "features": [
+        "Open floor plan conversion",
+        "Room additions",
+        "Structural assessment",
+        "Finish carpentry & trim",
+        "Flooring & paint"
+      ],
+      "imageUrl": "assets/images/services/interior.jpg",
+      "priceRange": "$30,000 – $120,000",
+      "icon": "open_in_full"
+    },
+    {
+      "id": "structural",
+      "title": "Structural Modifications",
+      "description": "Safe, expertly engineered structural changes that transform your home's layout. Our services include load-bearing wall removal, steel beam installation, and complete engineering coordination.",
+      "features": [
+        "Load-bearing wall removal",
+        "Steel beam installation",
+        "Foundation inspection & repair",
+        "Engineering coordination",
+        "Code compliance"
+      ],
+      "imageUrl": "assets/images/services/structural.jpg",
+      "priceRange": "$15,000 – $60,000",
+      "icon": "foundation"
+    },
+    {
+      "id": "window-film",
+      "title": "Window Film Installation",
+      "description": "Residential window tinting for UV protection, heat reduction, and privacy. Professional installation for all glass types — including doors, skylights, and patio enclosures. Fast turnaround, no mess.",
+      "features": [
+        "UV & solar heat rejection film",
+        "Privacy & decorative film",
+        "All glass types: windows, doors, skylights",
+        "Patio enclosures & sliding doors",
+        "Professional cut & install"
+      ],
+      "imageUrl": "assets/images/services/window-film.jpg",
+      "priceRange": "$500 – $3,500",
+      "icon": "window"
+    },
+    {
+      "id": "alterations",
+      "title": "Small Alterations & Finishing",
+      "description": "Post-renovation touch-ups and standalone small jobs. Painting, rail replacement, hardware swaps, door adjustments, and other custom finishing work — no job is too small.",
+      "features": [
+        "Interior & exterior painting",
+        "Rail & baluster replacement",
+        "Door & hardware adjustments",
+        "Trim & baseboard finishing",
+        "Custom small carpentry"
+      ],
+      "imageUrl": "assets/images/services/alterations.jpg",
+      "priceRange": "$300 – $5,000",
+      "icon": "handyman"
+    }
+  ]
+}

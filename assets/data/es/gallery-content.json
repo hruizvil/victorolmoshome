@@ -1,0 +1,138 @@
+{
+  "categories": [
+    { "id": "all",        "label": "Todos los Proyectos" },
+    { "id": "kitchen",    "label": "Cocinas"             },
+    { "id": "bathroom",   "label": "Baños"               },
+    { "id": "interior",   "label": "Interiores"          },
+    { "id": "structural", "label": "Estructural"         },
+    { "id": "adu",        "label": "ADU / Exterior"      }
+  ],
+  "items": [
+    {
+      "id": "bathroom-2026",
+      "title": "Renovación Completa de Baño — Orange County, CA",
+      "category": "bathroom",
+      "imageUrl": "assets/images/bathroom_2026/after_1.jpg",
+      "description": "Remodelación completa con ducha walk-in a medida, azulejos de diseñador y accesorios modernos. Una transformación impresionante de un baño de los años 90.",
+      "projectYear": 2026,
+      "location": "Orange County, CA"
+    },
+    {
+      "id": "backyard-adu-2026",
+      "title": "ADU en Patio Trasero — Orange County, CA",
+      "category": "adu",
+      "imageUrl": "assets/images/backyard_adu_2026/108d43bc-24e9-4fcd-8afb-541952e701bd.jpg",
+      "description": "Unidad de vivienda accesoria construida en el patio trasero de una vivienda unifamiliar en OC. Construcción completa desde los cimientos hasta el acabado final, con permisos y cumplimiento de código.",
+      "projectYear": 2026,
+      "location": "Orange County, CA"
+    },
+    {
+      "id": "kitchen-001",
+      "title": "Cocina Blanca Moderna — Newport Beach",
+      "category": "kitchen",
+      "imageUrl": "assets/images/gallery/kitchen-001.jpg",
+      "description": "Reconstrucción completa de cocina con isla de cuarzo en cascada, gabinetes shaker a medida y paneles de electrodomésticos integrados.",
+      "projectYear": 2024,
+      "location": "Newport Beach, CA"
+    },
+    {
+      "id": "kitchen-002",
+      "title": "Remodelación de Cocina de Concepto Abierto — Irvine",
+      "category": "kitchen",
+      "imageUrl": "assets/images/gallery/kitchen-002.jpg",
+      "description": "Se eliminó una pared no estructural para unir la cocina y el comedor, se añadió una gran península y nuevos gabinetes en todo el espacio.",
+      "projectYear": 2023,
+      "location": "Irvine, CA"
+    },
+    {
+      "id": "kitchen-003",
+      "title": "Renovación de Cocina Transitional — Mission Viejo",
+      "category": "kitchen",
+      "imageUrl": "assets/images/gallery/kitchen-003.jpg",
+      "description": "Gabinetes bicolor, salpicadero de mármol e iluminación actualizada transforman esta cocina familiar en un espacio de diseño.",
+      "projectYear": 2022,
+      "location": "Mission Viejo, CA"
+    },
+    {
+      "id": "bathroom-001",
+      "title": "Baño Principal Tipo Spa — Laguna Niguel",
+      "category": "bathroom",
+      "imageUrl": "assets/images/gallery/bathroom-001.jpg",
+      "description": "Bañera de inmersión independiente, ducha con walk-in y cabezal de lluvia, pisos calefaccionados y vanity doble a medida.",
+      "projectYear": 2024,
+      "location": "Laguna Niguel, CA"
+    },
+    {
+      "id": "bathroom-002",
+      "title": "Renovación de Baño de Huéspedes — Anaheim Hills",
+      "category": "bathroom",
+      "imageUrl": "assets/images/gallery/bathroom-002.jpg",
+      "description": "Reemplazo completo de azulejos, nuevo vanity flotante, accesorios negro mate y ducha con azulejos de metro.",
+      "projectYear": 2023,
+      "location": "Anaheim Hills, CA"
+    },
+    {
+      "id": "bathroom-003",
+      "title": "Renovación de Baño Infantil — Tustin",
+      "category": "bathroom",
+      "imageUrl": "assets/images/gallery/bathroom-003.jpg",
+      "description": "Azulejo de porcelana resistente, vanity de doble lavabo y combo bañera/ducha con estantes integrados para toda la familia.",
+      "projectYear": 2022,
+      "location": "Tustin, CA"
+    },
+    {
+      "id": "interior-001",
+      "title": "Conversión a Planta Abierta — Lake Forest",
+      "category": "interior",
+      "imageUrl": "assets/images/gallery/interior-001.jpg",
+      "description": "Se eliminó la pared de la cocina y se reconfiguró el espacio de vida para crear una gran sala abierta y luminosa. Nuevo piso de madera en todo el espacio.",
+      "projectYear": 2024,
+      "location": "Lake Forest, CA"
+    },
+    {
+      "id": "interior-002",
+      "title": "Adición de Habitación Extra — Yorba Linda",
+      "category": "interior",
+      "imageUrl": "assets/images/gallery/interior-002.jpg",
+      "description": "Adición de 500 pies cuadrados que convierte el garaje en desuso en una oficina en casa y sala de juegos con libreros a medida.",
+      "projectYear": 2023,
+      "location": "Yorba Linda, CA"
+    },
+    {
+      "id": "interior-003",
+      "title": "Ampliación del Comedor — San Clemente",
+      "category": "interior",
+      "imageUrl": "assets/images/gallery/interior-003.jpg",
+      "description": "Se extendió el comedor hacia el patio trasero añadiendo puertas de vidrio plegables para una vida interior-exterior sin interrupciones.",
+      "projectYear": 2022,
+      "location": "San Clemente, CA"
+    },
+    {
+      "id": "structural-001",
+      "title": "Remoción de Pared de Carga — Huntington Beach",
+      "category": "structural",
+      "imageUrl": "assets/images/gallery/structural-001.jpg",
+      "description": "Instalación de viga de acero diseñada por ingenieros reemplaza la pared de carga entre la cocina y la sala, abriendo 22 pies lineales.",
+      "projectYear": 2024,
+      "location": "Huntington Beach, CA"
+    },
+    {
+      "id": "structural-002",
+      "title": "Reparación y Nivelación de Cimientos — Fullerton",
+      "category": "structural",
+      "imageUrl": "assets/images/gallery/structural-002.jpg",
+      "description": "Evaluación completa de cimientos, instalación de pilotes y nivelación estructural para una casa ranch de los años 60.",
+      "projectYear": 2023,
+      "location": "Fullerton, CA"
+    },
+    {
+      "id": "structural-003",
+      "title": "Conversión de Garaje — Costa Mesa",
+      "category": "structural",
+      "imageUrl": "assets/images/gallery/structural-003.jpg",
+      "description": "Conversión estructural completa de garaje separado a unidad de vivienda accesoria (ADU), incluyendo trabajo de cimentación, enmarcado y todas las conexiones de servicios.",
+      "projectYear": 2022,
+      "location": "Costa Mesa, CA"
+    }
+  ]
+}

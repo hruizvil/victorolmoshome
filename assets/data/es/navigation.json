@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "name": "Victor Olmos Remodelaciones · OC",
+    "tagline": "Expertos en Remodelación del Condado de Orange",
+    "logo": "assets/images/meridian-logo.png"
+  },
+  "mainMenu": [
+    { "id": "home",     "label": "INICIO",    "route": "/",         "order": 1 },
+    { "id": "services", "label": "SERVICIOS", "route": "/services", "order": 2 },
+    { "id": "gallery",  "label": "GALERÍA",   "route": "/gallery",  "order": 3 },
+    { "id": "about",    "label": "NOSOTROS",  "route": "/about",    "order": 4 },
+    { "id": "contact",  "label": "CONTACTO",  "route": "/contact",  "order": 5 }
+  ],
+  "contactInfo": {
+    "phone": "(714) 555-0192",
+    "email": "info@victorolmoshome.com",
+    "hours": "Lunes – Viernes: 7am – 6pm"
+  },
+  "socialLinks": [
+    { "id": "houzz",     "label": "Houzz",     "url": "#", "icon": "h" },
+    { "id": "instagram", "label": "Instagram", "url": "#", "icon": "i" },
+    { "id": "facebook",  "label": "Facebook",  "url": "#", "icon": "f" }
+  ]
+}

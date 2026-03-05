@@ -1,0 +1,29 @@
+{
+  "pageTitle": "Acerca de Victor Olmos Home Renovations · OC",
+  "pageDescription": "20 años de excelencia en remodelación residencial en el Condado de Orange",
+  "story": "Fundada en 2004, Victor Olmos Home Renovations comenzó con una misión simple: transformar los hogares del Condado de Orange con la artesanía y el cuidado que cada propietario merece. Lo que comenzó como un pequeño equipo de constructores apasionados ha crecido hasta convertirse en una de las empresas de remodelación residencial más confiables del Condado de Orange — y permanecemos orgullosamente enfocados solo en trabajo residencial. En más de dos décadas, hemos completado más de 500 proyectos en todo el Condado de Orange, desde Irvine hasta Newport Beach, desde Anaheim hasta Mission Viejo. Nuestra reputación se construye completamente de boca en boca, lo que le dice todo sobre cómo tratamos a nuestros clientes y sus hogares.",
+  "values": [
+    {
+      "icon": "verified",
+      "title": "Integridad",
+      "description": "Precios transparentes, plazos honestos y sin costos sorpresa. Decimos lo que decimos y hacemos lo que decimos."
+    },
+    {
+      "icon": "construction",
+      "title": "Artesanía",
+      "description": "Cada junta, azulejo y acabado se ejecuta con precisión. Nos enorgullecemos de un trabajo que dura décadas."
+    },
+    {
+      "icon": "groups",
+      "title": "Comunidad",
+      "description": "Vivimos y trabajamos en el Condado de Orange. Cada hogar que remodelamos es el hogar de un vecino, y lo tratamos de esa manera."
+    }
+  ],
+  "milestones": [
+    { "year": "2004", "event": "Fundación de Victor Olmos Home Renovations en el Condado de Orange" },
+    { "year": "2008", "event": "Expansión a servicios completos de modificación estructural" },
+    { "year": "2012", "event": "Completamos el proyecto número 100 de remodelación de cocina" },
+    { "year": "2018", "event": "Reconocidos como Mejor Contratista de OC por asociación local" },
+    { "year": "2024", "event": "Más de 500 proyectos completados y seguimos creciendo" }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "pageTitle": "Nuestros Servicios",
+  "pageDescription": "Servicios completos de remodelación para propietarios del Condado de Orange",
+  "services": [
+    {
+      "id": "kitchen",
+      "title": "Remodelación de Cocinas",
+      "description": "Transforme su cocina en el corazón de su hogar. Desde gabinetes a medida y encimeras premium hasta rediseños completos de distribución, nuestro equipo entrega cocinas impresionantes que combinan belleza con funcionalidad.",
+      "features": [
+        "Instalación de gabinetes a medida",
+        "Encimeras de cuarzo y granito",
+        "Diseño de isla y península",
+        "Integración de electrodomésticos",
+        "Plomería y trabajo eléctrico"
+      ],
+      "imageUrl": "assets/images/services/kitchen.jpg",
+      "priceRange": "$25,000 – $85,000",
+      "icon": "countertops"
+    },
+    {
+      "id": "bathroom",
+      "title": "Remodelación de Baños",
+      "description": "Cree su retiro personal con una lujosa renovación de baño. Ya sea que desee un baño principal tipo spa o un baño familiar funcional, diseñamos y construimos espacios que elevan su rutina diaria.",
+      "features": [
+        "Trabajo de azulejos a medida y impermeabilización",
+        "Instalación de vanity y accesorios",
+        "Diseño de ducha con walk-in",
+        "Instalación de bañera de inmersión",
+        "Ventilación e iluminación"
+      ],
+      "imageUrl": "assets/images/services/bathroom.jpg",
+      "priceRange": "$12,000 – $45,000",
+      "icon": "bathtub"
+    },
+    {
+      "id": "interior",
+      "title": "Ampliaciones Interiores",
+      "description": "Maximice el potencial de su hogar con planificación inteligente de espacios y adiciones de habitaciones. Nos especializamos en conversiones de planta abierta que eliminan paredes y crean espacios de vida modernos y fluidos.",
+      "features": [
+        "Conversión a planta abierta",
+        "Adiciones de habitaciones",
+        "Evaluación estructural",
+        "Carpintería de acabado y molduras",
+        "Pisos y pintura"
+      ],
+      "imageUrl": "assets/images/services/interior.jpg",
+      "priceRange": "$30,000 – $120,000",
+      "icon": "open_in_full"
+    },
+    {
+      "id": "structural",
+      "title": "Modificaciones Estructurales",
+      "description": "Cambios estructurales seguros y expertamente diseñados que transforman la distribución de su hogar. Nuestros servicios incluyen remoción de paredes de carga, instalación de vigas de acero y coordinación completa de ingeniería.",
+      "features": [
+        "Remoción de paredes de carga",
+        "Instalación de vigas de acero",
+        "Inspección y reparación de cimientos",
+        "Coordinación de ingeniería",
+        "Cumplimiento de código"
+      ],
+      "imageUrl": "assets/images/services/structural.jpg",
+      "priceRange": "$15,000 – $60,000",
+      "icon": "foundation"
+    },
+    {
+      "id": "window-film",
+      "title": "Instalación de Película Solar",
+      "description": "Tintado residencial de ventanas para protección UV, reducción de calor y privacidad. Instalación profesional para todo tipo de vidrios — incluyendo puertas, tragaluces y cerramientos de patio. Entrega rápida, sin desorden.",
+      "features": [
+        "Película de rechazo solar y UV",
+        "Película de privacidad y decorativa",
+        "Todo tipo de vidrio: ventanas, puertas, tragaluces",
+        "Cerramientos de patio y puertas corredizas",
+        "Corte e instalación profesional"
+      ],
+      "imageUrl": "assets/images/services/window-film.jpg",
+      "priceRange": "$500 – $3,500",
+      "icon": "window"
+    },
+    {
+      "id": "alterations",
+      "title": "Pequeñas Alteraciones y Acabados",
+      "description": "Retoques post-remodelación y trabajos independientes de menor escala. Pintura, reemplazo de barandales, cambio de herrajes, ajuste de puertas y otros trabajos de acabado personalizados — ningún trabajo es demasiado pequeño.",
+      "features": [
+        "Pintura interior y exterior",
+        "Reemplazo de barandales y balaustres",
+        "Ajuste de puertas y herrajes",
+        "Acabado de molduras y zócalos",
+        "Carpintería pequeña a medida"
+      ],
+      "imageUrl": "assets/images/services/alterations.jpg",
+      "priceRange": "$300 – $5,000",
+      "icon": "handyman"
+    }
+  ]
+}

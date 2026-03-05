@@ -1,0 +1,116 @@
+{
+  "hero": {
+    "announcement": "Now Scheduling Spring 2026 Projects",
+    "title": "Orange County Home Renovations — Done Right",
+    "subtitle": "Kitchen · Bathroom · Interior · Window Film · 20 Years",
+    "ctaButtons": [
+      { "text": "Get Free Estimate", "route": "/contact", "type": "primary" },
+      { "text": "See Our Work",      "route": "/gallery", "type": "secondary" }
+    ]
+  },
+  "whatIsCapoeira": {
+    "title": "Transforming Orange County Homes Since 2004",
+    "description": "Victor Olmos Home Renovations is Orange County's trusted residential remodeling specialist. Founded in 2004, we have spent over two decades perfecting our craft in kitchens, bathrooms, and structural transformations. We work exclusively with homeowners — no commercial projects — because we believe residential remodeling requires a special level of care, communication, and craftsmanship.",
+    "highlights": [
+      "20+ years of residential construction experience",
+      "Fully licensed and bonded in California",
+      "Serving Irvine, Newport Beach, Anaheim, and all of OC",
+      "Residential projects only — focused expertise",
+      "Window film & small alterations available"
+    ]
+  },
+  "benefits": [
+    {
+      "id": "craftsmanship",
+      "icon": "🔨",
+      "title": "Expert Craftsmanship",
+      "description": "Two decades of precision remodeling means your project is built to last. We use premium materials and proven techniques on every job.",
+      "order": 1
+    },
+    {
+      "id": "schedule",
+      "icon": "📅",
+      "title": "On-Time Delivery",
+      "description": "We respect your home and your schedule. Projects are planned meticulously and completed on time, with minimal disruption to your daily life.",
+      "order": 2
+    },
+    {
+      "id": "quality",
+      "icon": "⭐",
+      "title": "Premium Materials",
+      "description": "From custom cabinetry to imported tile, we source only the best materials that match your style and budget requirements.",
+      "order": 3
+    },
+    {
+      "id": "licensed",
+      "icon": "🛡️",
+      "title": "Licensed & Insured",
+      "description": "Fully licensed, bonded, and insured in California. We handle all necessary paperwork so you never have to worry about compliance.",
+      "order": 4
+    }
+  ],
+  "classes": {
+    "title": "What We Do",
+    "description": "Full-service residential remodeling across Orange County",
+    "ageGroups": [
+      {
+        "name": "Kitchen Remodeling",
+        "description": "Complete kitchen transformations — custom cabinetry, countertops, and full layout redesigns.",
+        "icon": "countertops"
+      },
+      {
+        "name": "Bathroom Remodeling",
+        "description": "Luxury bathroom renovations including custom tile, walk-in showers, and designer fixtures.",
+        "icon": "bathtub"
+      },
+      {
+        "name": "Interior Expansions",
+        "description": "Open floor plans, room additions, and space optimization to maximize your home's potential.",
+        "icon": "open_in_full"
+      },
+      {
+        "name": "Structural Modifications",
+        "description": "Safe, expertly engineered structural work including wall removal and beam installation.",
+        "icon": "foundation"
+      },
+      {
+        "name": "Window Film Installation",
+        "description": "Residential tinting for UV protection, heat reduction, and privacy on all glass types.",
+        "icon": "window"
+      },
+      {
+        "name": "Small Alterations",
+        "description": "Touch-ups and standalone jobs: painting, rail replacement, hardware swaps, and custom finishing.",
+        "icon": "handyman"
+      }
+    ]
+  },
+  "whyAbada": {
+    "title": "Why Choose Victor Olmos?",
+    "subtitle": "Orange County's Trusted Remodeling Experts",
+    "description": "With two decades of experience transforming homes across Orange County, we have built a reputation on quality, reliability, and craftsmanship. Every project — from a bathroom refresh to a full structural modification — receives the same level of dedication and attention to detail.",
+    "stats": [
+      { "value": "20+",  "label": "Years Experience"   },
+      { "value": "500+", "label": "Projects Completed" },
+      { "value": "4.9★", "label": "Client Rating"      },
+      { "value": "OC",   "label": "Residential Focus"  }
+    ]
+  },
+  "callToAction": {
+    "title": "Ready to Transform Your Home?",
+    "description": "Free estimates · No obligation · Licensed · Insured",
+    "buttonText": "Get Free Estimate",
+    "buttonRoute": "/contact",
+    "secondaryText": "Licensed · Bonded · Insured · Family Owned Since 2004"
+  },
+  "testimonial": {
+    "quote": "Victor's team transformed our kitchen in just three weeks. The attention to detail was incredible — every cabinet, every tile, exactly as we envisioned. Best contractor we've ever worked with.",
+    "author": "Maria R., Irvine",
+    "rating": 5
+  },
+  "galleryPreview": [
+    { "title": "Kitchen Remodel", "location": "Irvine, CA", "category": "kitchen" },
+    { "title": "Bathroom Renovation", "location": "Newport Beach, CA", "category": "bathroom" },
+    { "title": "Open Floor Plan", "location": "Anaheim Hills, CA", "category": "interior" }
+  ]
+}

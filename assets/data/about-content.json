@@ -1,0 +1,29 @@
+{
+  "pageTitle": "About Victor Olmos Home Renovations · OC",
+  "pageDescription": "20 years of residential remodeling excellence in Orange County",
+  "story": "Founded in 2004, Victor Olmos Home Renovations began with a simple mission: transform Orange County homes with the craftsmanship and care that every homeowner deserves. What started as a small team of passionate builders has grown into one of Orange County's most trusted residential remodeling companies — and we remain proudly focused on residential work only. Over two decades, we have completed more than 500 projects across Orange County, from Irvine to Newport Beach, from Anaheim to Mission Viejo. Our reputation is built entirely on word of mouth, which tells you everything about how we treat our clients and their homes.",
+  "values": [
+    {
+      "icon": "verified",
+      "title": "Integrity",
+      "description": "Transparent pricing, honest timelines, and no surprise costs. We say what we mean and do what we say."
+    },
+    {
+      "icon": "construction",
+      "title": "Craftsmanship",
+      "description": "Every joint, tile, and finish is executed with precision. We take pride in work that lasts for decades."
+    },
+    {
+      "icon": "groups",
+      "title": "Community",
+      "description": "We live and work in Orange County. Every home we remodel is a neighbor's home, and we treat it that way."
+    }
+  ],
+  "milestones": [
+    { "year": "2004", "event": "Founded Victor Olmos Home Renovations in Orange County" },
+    { "year": "2008", "event": "Expanded to full structural modification services" },
+    { "year": "2012", "event": "Completed 100th kitchen remodeling project" },
+    { "year": "2018", "event": "Recognized as Top OC Contractor by local association" },
+    { "year": "2024", "event": "500+ completed projects and growing" }
+  ]
+}
