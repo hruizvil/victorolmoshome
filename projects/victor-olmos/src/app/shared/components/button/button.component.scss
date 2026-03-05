@@ -1,0 +1,66 @@
+@import 'variables';
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: $font-primary;
+  letter-spacing: 0.025em;
+
+  &:focus-visible {
+    outline: 2px solid $secondary-color;
+    outline-offset: 2px;
+  }
+}
+
+// Sizes
+.btn-small  { padding: 0.5rem 1rem;   font-size: 0.875rem;  }
+.btn-medium { padding: 0.75rem 1.5rem; font-size: 1rem;      }
+.btn-large  { padding: 1rem 2rem;      font-size: 1.125rem;  }
+
+// Variants - using charcoal/steel-blue instead of purple/orange
+.btn-primary {
+  background-color: $secondary-color;
+  color: $white;
+  border-color: $secondary-color;
+
+  &:hover:not(:disabled) {
+    background-color: $secondary-dark;
+    border-color: $secondary-dark;
+    transform: translateY(-1px);
+  }
+}
+
+.btn-secondary {
+  background-color: $white;
+  color: $primary-color;
+  border-color: $white;
+
+  &:hover:not(:disabled) {
+    background-color: $gray-100;
+  }
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: $white;
+  border-color: $white;
+
+  &:hover:not(:disabled) {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+}
+
+.btn-full-width { width: 100%; }
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}

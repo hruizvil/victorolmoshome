@@ -1,0 +1,117 @@
+@import 'variables';
+
+:host { display: block; }
+
+.ba-wrapper {
+  width: 100%;
+}
+
+.ba-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  border-radius: 12px;
+  user-select: none;
+  cursor: col-resize;
+
+  @include tablet { border-radius: 16px; }
+}
+
+// AFTER side — full container, image or gradient fallback
+.ba-after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, $primary-dark 0%, $secondary-color 100%);
+}
+
+// BEFORE side — same full container size; clipped via clip-path from the right
+.ba-before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #6b6560 0%, #9e9690 50%, #b5afa8 100%);
+}
+
+// Real photo inside each side
+.ba-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+// Divider line
+.ba-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background-color: white;
+  transform: translateX(-50%);
+  pointer-events: none;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+}
+
+// Drag handle circle
+.ba-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.ba-arrow {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: $primary-color;
+  line-height: 1;
+}
+
+// BEFORE / AFTER labels
+.ba-label {
+  position: absolute;
+  top: 1rem;
+  background-color: rgba(0, 0, 0, 0.55);
+  color: white;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 0.25rem 0.625rem;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.ba-label-left  { left: 1rem; }
+.ba-label-right { right: 1rem; }
+
+// Invisible range input — sits on top and captures drag
+.ba-range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: col-resize;
+  margin: 0;
+  padding: 0;
+  -webkit-appearance: none;
+}
+
+// Caption below
+.ba-caption {
+  text-align: center;
+  font-size: 0.875rem;
+  color: $text-secondary;
+  margin-top: 0.75rem;
+  font-style: italic;
+}

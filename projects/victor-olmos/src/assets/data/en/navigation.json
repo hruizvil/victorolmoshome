@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "name": "Victor Olmos Home Renovations · OC",
+    "tagline": "Orange County's Home Renovation Experts",
+    "logo": "assets/images/meridian-logo.png"
+  },
+  "mainMenu": [
+    { "id": "home",     "label": "HOME",     "route": "/",         "order": 1 },
+    { "id": "services", "label": "SERVICES", "route": "/services", "order": 2 },
+    { "id": "gallery",  "label": "GALLERY",  "route": "/gallery",  "order": 3 },
+    { "id": "about",    "label": "ABOUT US", "route": "/about",    "order": 4 },
+    { "id": "contact",  "label": "CONTACT",  "route": "/contact",  "order": 5 }
+  ],
+  "contactInfo": {
+    "phone": "(714) 555-0192",
+    "email": "info@victorolmoshome.com",
+    "hours": "Monday – Friday: 7am – 6pm"
+  },
+  "socialLinks": [
+    { "id": "houzz",     "label": "Houzz",     "url": "#", "icon": "h" },
+    { "id": "instagram", "label": "Instagram", "url": "#", "icon": "i" },
+    { "id": "facebook",  "label": "Facebook",  "url": "#", "icon": "f" }
+  ]
+}

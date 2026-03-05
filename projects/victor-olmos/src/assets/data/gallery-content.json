@@ -1,0 +1,119 @@
+{
+  "categories": [
+    { "id": "all",        "label": "All Projects"  },
+    { "id": "kitchen",    "label": "Kitchen"        },
+    { "id": "bathroom",   "label": "Bathroom"       },
+    { "id": "interior",   "label": "Interior"       },
+    { "id": "structural", "label": "Structural"     }
+  ],
+  "items": [
+    {
+      "id": "kitchen-001",
+      "title": "Modern White Kitchen — Newport Beach",
+      "category": "kitchen",
+      "imageUrl": "assets/images/gallery/kitchen-001.jpg",
+      "description": "Full kitchen gut and rebuild featuring quartz waterfall island, custom shaker cabinets, and integrated appliance panels.",
+      "projectYear": 2024,
+      "location": "Newport Beach, CA"
+    },
+    {
+      "id": "kitchen-002",
+      "title": "Open-Concept Kitchen Remodel — Irvine",
+      "category": "kitchen",
+      "imageUrl": "assets/images/gallery/kitchen-002.jpg",
+      "description": "Removed non-load-bearing wall to merge kitchen and dining area, added a large peninsula and new cabinetry throughout.",
+      "projectYear": 2023,
+      "location": "Irvine, CA"
+    },
+    {
+      "id": "kitchen-003",
+      "title": "Transitional Kitchen Upgrade — Mission Viejo",
+      "category": "kitchen",
+      "imageUrl": "assets/images/gallery/kitchen-003.jpg",
+      "description": "Two-tone cabinetry, marble backsplash, and upgraded lighting transform this family kitchen into a designer showcase.",
+      "projectYear": 2022,
+      "location": "Mission Viejo, CA"
+    },
+    {
+      "id": "bathroom-001",
+      "title": "Spa Master Bathroom — Laguna Niguel",
+      "category": "bathroom",
+      "imageUrl": "assets/images/gallery/bathroom-001.jpg",
+      "description": "Freestanding soaking tub, frameless walk-in shower with rain head, heated floors, and custom double vanity.",
+      "projectYear": 2024,
+      "location": "Laguna Niguel, CA"
+    },
+    {
+      "id": "bathroom-002",
+      "title": "Guest Bathroom Refresh — Anaheim Hills",
+      "category": "bathroom",
+      "imageUrl": "assets/images/gallery/bathroom-002.jpg",
+      "description": "Full tile replacement, new floating vanity, matte black fixtures, and subway tile shower surround.",
+      "projectYear": 2023,
+      "location": "Anaheim Hills, CA"
+    },
+    {
+      "id": "bathroom-003",
+      "title": "Kids Bathroom Renovation — Tustin",
+      "category": "bathroom",
+      "imageUrl": "assets/images/gallery/bathroom-003.jpg",
+      "description": "Durable porcelain tile, dual-sink vanity, and tub/shower combo with built-in niche shelving for the whole family.",
+      "projectYear": 2022,
+      "location": "Tustin, CA"
+    },
+    {
+      "id": "interior-001",
+      "title": "Open Floor Plan Conversion — Lake Forest",
+      "category": "interior",
+      "imageUrl": "assets/images/gallery/interior-001.jpg",
+      "description": "Removed kitchen wall and reconfigured living space for an open, airy great room. New hardwood flooring throughout.",
+      "projectYear": 2024,
+      "location": "Lake Forest, CA"
+    },
+    {
+      "id": "interior-002",
+      "title": "Bonus Room Addition — Yorba Linda",
+      "category": "interior",
+      "imageUrl": "assets/images/gallery/interior-002.jpg",
+      "description": "500 sq ft room addition converting unused garage space into a home office and playroom with custom built-ins.",
+      "projectYear": 2023,
+      "location": "Yorba Linda, CA"
+    },
+    {
+      "id": "interior-003",
+      "title": "Dining Room Expansion — San Clemente",
+      "category": "interior",
+      "imageUrl": "assets/images/gallery/interior-003.jpg",
+      "description": "Extended dining room footprint into backyard patio, adding folding glass doors for seamless indoor-outdoor living.",
+      "projectYear": 2022,
+      "location": "San Clemente, CA"
+    },
+    {
+      "id": "structural-001",
+      "title": "Load-Bearing Wall Removal — Huntington Beach",
+      "category": "structural",
+      "imageUrl": "assets/images/gallery/structural-001.jpg",
+      "description": "Engineered steel beam installation replaces load-bearing wall between kitchen and living room, opening 22 linear feet.",
+      "projectYear": 2024,
+      "location": "Huntington Beach, CA"
+    },
+    {
+      "id": "structural-002",
+      "title": "Foundation Repair & Leveling — Fullerton",
+      "category": "structural",
+      "imageUrl": "assets/images/gallery/structural-002.jpg",
+      "description": "Complete foundation assessment, pier installation, and structural leveling for a 1960s ranch-style home.",
+      "projectYear": 2023,
+      "location": "Fullerton, CA"
+    },
+    {
+      "id": "structural-003",
+      "title": "Garage Conversion — Costa Mesa",
+      "category": "structural",
+      "imageUrl": "assets/images/gallery/structural-003.jpg",
+      "description": "Full structural conversion of detached garage to ADU, including new foundation work, framing, and all utility connections.",
+      "projectYear": 2022,
+      "location": "Costa Mesa, CA"
+    }
+  ]
+}

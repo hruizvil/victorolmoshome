@@ -1,0 +1,106 @@
+@import 'variables';
+
+.footer {
+  background-color: $gray-900;
+  color: $gray-300;
+  padding-top: $spacing-2xl;
+}
+
+.footer-container {
+  @include container;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-xl;
+  padding-bottom: $spacing-xl;
+
+  @include tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include desktop {
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: $spacing-2xl;
+  }
+}
+
+.footer-section {
+  h3 {
+    color: $white;
+    font-size: 1.375rem;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    margin-bottom: 0.25rem;
+  }
+
+  h4 {
+    color: $white;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+  }
+
+  .footer-tagline {
+    font-size: 0.8rem;
+    color: $gray-500;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.75rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: $gray-400;
+  }
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    margin-bottom: 0.625rem;
+  }
+
+  a {
+    color: $gray-400;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: $secondary-light;
+    }
+  }
+}
+
+.contact-info {
+  font-size: 0.875rem;
+  line-height: 2;
+
+  strong { color: $gray-300; }
+
+  a {
+    color: $secondary-light;
+    text-decoration: none;
+    font-weight: 600;
+
+    &:hover { color: $white; }
+  }
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: $spacing-lg 0;
+  text-align: center;
+
+  p {
+    font-size: 0.8125rem;
+    color: $gray-600;
+  }
+}

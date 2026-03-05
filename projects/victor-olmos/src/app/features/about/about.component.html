@@ -1,0 +1,99 @@
+<!-- SECTION 1: Hero -->
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <h1 class="page-hero-title">About Meridian Home Renovations</h1>
+    <p class="page-hero-description">Founded in 2004, we are Orange County's trusted residential remodeling specialists — 20 years of craftsmanship, integrity, and community.</p>
+  </div>
+</section>
+
+@if (content(); as data) {
+
+  <!-- SECTION 2: Story -->
+  <section class="story-section">
+    <div class="story-container">
+      <div class="story-grid">
+        <div class="story-text">
+          <h2 class="section-title">Our Story</h2>
+          <div class="story-divider"></div>
+          <p class="story-body">{{ data.story }}</p>
+          <div class="story-stats">
+            <div class="story-stat">
+              <span class="story-stat-value">20+</span>
+              <span class="story-stat-label">Years in Business</span>
+            </div>
+            <div class="story-stat">
+              <span class="story-stat-value">500+</span>
+              <span class="story-stat-label">Projects Completed</span>
+            </div>
+            <div class="story-stat">
+              <span class="story-stat-value">100%</span>
+              <span class="story-stat-label">Residential Focus</span>
+            </div>
+          </div>
+        </div>
+        <div class="story-image">
+          <div class="image-placeholder">
+            <span class="material-symbols-outlined placeholder-icon">home</span>
+            <span class="placeholder-text">Meridian Team · Est. 2004</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Values -->
+  <section class="values-section">
+    <div class="values-container">
+      <h2 class="section-title text-center">Our Core Values</h2>
+      <p class="section-subtitle">The principles that guide every project, every client, every day.</p>
+      <div class="values-grid">
+        @for (value of data.values; track value.title) {
+          <div class="value-card">
+            <div class="value-icon-wrap">
+              <span class="material-symbols-outlined value-icon">{{ value.icon }}</span>
+            </div>
+            <h3 class="value-title">{{ value.title }}</h3>
+            <p class="value-description">{{ value.description }}</p>
+          </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Timeline -->
+  <section class="timeline-section">
+    <div class="timeline-container">
+      <h2 class="section-title text-center">Our Journey</h2>
+      <p class="section-subtitle">Key milestones in 20 years of building Orange County homes.</p>
+      <div class="timeline">
+        @for (milestone of data.milestones; track milestone.year) {
+          <div class="timeline-item">
+            <div class="timeline-marker">
+              <div class="timeline-dot"></div>
+              <div class="timeline-line"></div>
+            </div>
+            <div class="timeline-content">
+              <span class="timeline-year">{{ milestone.year }}</span>
+              <p class="timeline-event">{{ milestone.event }}</p>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: CTA -->
+  <section class="about-cta">
+    <div class="about-cta-inner">
+      <h2>Let's Build Something Together</h2>
+      <p>With 20 years of experience and 500+ projects completed, Meridian is ready to transform your Orange County home.</p>
+      <app-button
+        text="Get Free Estimate"
+        link="/contact"
+        variant="secondary"
+        size="large">
+      </app-button>
+    </div>
+  </section>
+
+}

@@ -1,0 +1,82 @@
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <h1 class="page-hero-title">Real Transformations Across Orange County</h1>
+    <p class="page-hero-description">Over 500 completed remodeling projects across Orange County. Browse our work and imagine what's possible for your home.</p>
+  </div>
+</section>
+
+@if (content(); as data) {
+
+  <!-- Filter Tabs -->
+  <section class="filter-section">
+    <div class="filter-container">
+      <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+        @for (cat of data.categories; track cat.id) {
+          <button
+            class="filter-tab"
+            [class.active]="selectedCategory() === cat.id"
+            (click)="selectCategory(cat.id)"
+            role="tab"
+            [attr.aria-selected]="selectedCategory() === cat.id">
+            {{ cat.label }}
+          </button>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Grid -->
+  <section class="gallery-section">
+    <div class="gallery-container">
+      @if (filteredItems().length > 0) {
+        <div class="gallery-grid">
+          @for (item of filteredItems(); track item.id) {
+            <article class="gallery-card">
+              <div class="gallery-image">
+                @if (item.imageUrl) {
+                  <img
+                    class="gallery-img"
+                    [src]="item.imageUrl"
+                    [alt]="item.title"
+                    loading="lazy"
+                    (error)="hideImg($event)">
+                }
+                <span class="category-badge">{{ item.category | titlecase }}</span>
+              </div>
+              <div class="gallery-info">
+                <h3 class="gallery-title">{{ item.title }}</h3>
+                <p class="gallery-description">{{ item.description }}</p>
+                <div class="gallery-meta">
+                  <span class="meta-item">
+                    <span class="material-symbols-outlined meta-icon">location_on</span>
+                    {{ item.location }}
+                  </span>
+                  <span class="meta-item">
+                    <span class="material-symbols-outlined meta-icon">calendar_today</span>
+                    {{ item.projectYear }}
+                  </span>
+                </div>
+              </div>
+            </article>
+          }
+        </div>
+      } @else {
+        <div class="no-results">
+          <span class="material-symbols-outlined no-results-icon">search_off</span>
+          <p>No projects found in this category.</p>
+        </div>
+      }
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="gallery-cta">
+    <div class="gallery-cta-inner">
+      <h2>Start Your Project Today</h2>
+      <p>Ready to transform your home? Get a free estimate from Orange County's most trusted remodeling team.</p>
+      <a routerLink="/contact" class="cta-btn">Get a Free Estimate</a>
+    </div>
+  </section>
+
+}

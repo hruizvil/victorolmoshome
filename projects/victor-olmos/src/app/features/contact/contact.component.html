@@ -1,0 +1,244 @@
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <h1 class="page-hero-title">Get a Free Estimate</h1>
+    <p class="page-hero-description">Tell us about your project and we'll be in touch within one business day with a detailed consultation plan.</p>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="contact-container">
+    <div class="contact-grid">
+
+      <!-- ======================== FORM ======================== -->
+      <div class="form-column">
+        <div class="form-card">
+          <h2 class="form-title">Project Inquiry</h2>
+          <p class="form-subtitle">All fields are required. We never share your information.</p>
+
+          @if (submitSuccess()) {
+            <div class="alert alert-success" role="alert">
+              <span class="material-symbols-outlined alert-icon">check_circle</span>
+              <div>
+                <strong>Thank you, we received your inquiry!</strong>
+                <p>A member of our team will contact you within one business day to schedule your free consultation.</p>
+              </div>
+            </div>
+          }
+
+          @if (submitError()) {
+            <div class="alert alert-error" role="alert">
+              <span class="material-symbols-outlined alert-icon">error</span>
+              <div>
+                <strong>Something went wrong.</strong>
+                <p>Please try again or call us directly at <a href="tel:+17145550192">(714) 555-0192</a>.</p>
+              </div>
+            </div>
+          }
+
+          <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" novalidate>
+
+            <!-- Name & Phone -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Full Name</label>
+                <input
+                  id="name"
+                  type="text"
+                  formControlName="name"
+                  class="form-input"
+                  [class.input-error]="isFieldInvalid('name')"
+                  placeholder="Jane Smith"
+                  autocomplete="name">
+                @if (isFieldInvalid('name')) {
+                  <span class="field-error">Please enter your full name (at least 2 characters).</span>
+                }
+              </div>
+
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input
+                  id="phone"
+                  type="tel"
+                  formControlName="phone"
+                  class="form-input"
+                  [class.input-error]="isFieldInvalid('phone')"
+                  placeholder="(714) 555-0100"
+                  autocomplete="tel">
+                @if (isFieldInvalid('phone')) {
+                  <span class="field-error">Please enter a valid phone number.</span>
+                }
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input
+                id="email"
+                type="email"
+                formControlName="email"
+                class="form-input"
+                [class.input-error]="isFieldInvalid('email')"
+                placeholder="jane@example.com"
+                autocomplete="email">
+              @if (isFieldInvalid('email')) {
+                <span class="field-error">Please enter a valid email address.</span>
+              }
+            </div>
+
+            <!-- Service -->
+            <div class="form-group">
+              <label for="service" class="form-label">Service Interested In</label>
+              <select
+                id="service"
+                formControlName="service"
+                class="form-select"
+                [class.input-error]="isFieldInvalid('service')">
+                <option value="" disabled>Select a service...</option>
+                @for (opt of serviceOptions; track opt.value) {
+                  <option [value]="opt.value">{{ opt.label }}</option>
+                }
+              </select>
+              @if (isFieldInvalid('service')) {
+                <span class="field-error">Please select a service.</span>
+              }
+            </div>
+
+            <!-- Project Description -->
+            <div class="form-group">
+              <label for="projectDescription" class="form-label">Project Description</label>
+              <textarea
+                id="projectDescription"
+                formControlName="projectDescription"
+                class="form-textarea"
+                [class.input-error]="isFieldInvalid('projectDescription')"
+                rows="5"
+                placeholder="Describe your project — what you'd like to change, your goals, any specific requirements or inspiration...">
+              </textarea>
+              @if (isFieldInvalid('projectDescription')) {
+                <span class="field-error">Please describe your project (at least 20 characters).</span>
+              }
+            </div>
+
+            <!-- Preferred Contact -->
+            <div class="form-group">
+              <fieldset class="radio-fieldset">
+                <legend class="form-label">Preferred Contact Method</legend>
+                <div class="radio-group">
+                  <label class="radio-label">
+                    <input type="radio" formControlName="preferredContact" value="phone" class="radio-input">
+                    <span class="radio-custom"></span>
+                    Phone
+                  </label>
+                  <label class="radio-label">
+                    <input type="radio" formControlName="preferredContact" value="email" class="radio-input">
+                    <span class="radio-custom"></span>
+                    Email
+                  </label>
+                  <label class="radio-label">
+                    <input type="radio" formControlName="preferredContact" value="either" class="radio-input">
+                    <span class="radio-custom"></span>
+                    Either
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <!-- Timeline -->
+            <div class="form-group">
+              <label for="timeline" class="form-label">Project Timeline</label>
+              <select
+                id="timeline"
+                formControlName="timeline"
+                class="form-select"
+                [class.input-error]="isFieldInvalid('timeline')">
+                <option value="" disabled>When are you hoping to start?</option>
+                @for (opt of timelineOptions; track opt.value) {
+                  <option [value]="opt.value">{{ opt.label }}</option>
+                }
+              </select>
+              @if (isFieldInvalid('timeline')) {
+                <span class="field-error">Please select your preferred timeline.</span>
+              }
+            </div>
+
+            <!-- Submit -->
+            <button
+              type="submit"
+              class="submit-btn"
+              [class.submitting]="isSubmitting()"
+              [disabled]="isSubmitting()">
+              @if (isSubmitting()) {
+                <span class="material-symbols-outlined spin">autorenew</span>
+                Sending...
+              } @else {
+                Request Free Estimate
+              }
+            </button>
+
+          </form>
+        </div>
+      </div>
+
+      <!-- ======================== CONTACT INFO ======================== -->
+      <div class="info-column">
+        <div class="info-card">
+          <h2 class="info-title">Contact Information</h2>
+
+          <div class="info-items">
+            <div class="info-item">
+              <span class="material-symbols-outlined info-icon">phone</span>
+              <div>
+                <div class="info-label">Phone</div>
+                <a href="tel:+17145550192" class="info-value info-link">(714) 555-0192</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="material-symbols-outlined info-icon">email</span>
+              <div>
+                <div class="info-label">Email</div>
+                <a href="mailto:info@meridianrenovationsoc.com" class="info-value info-link">info&#64;meridianrenovationsoc.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="material-symbols-outlined info-icon">schedule</span>
+              <div>
+                <div class="info-label">Business Hours</div>
+                <span class="info-value">Monday – Friday: 7am – 6pm</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="material-symbols-outlined info-icon">location_on</span>
+              <div>
+                <div class="info-label">Service Area</div>
+                <span class="info-value">All of Orange County, CA</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <span class="material-symbols-outlined info-icon">verified</span>
+              <div>
+                <div class="info-label">CA Contractor License</div>
+                <span class="info-value">#1234567 — Licensed, Bonded &amp; Insured</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-areas-card">
+          <h3 class="service-areas-title">Cities We Serve</h3>
+          <div class="cities-grid">
+            @for (city of ['Irvine', 'Newport Beach', 'Anaheim', 'Huntington Beach', 'Costa Mesa', 'Mission Viejo', 'Laguna Niguel', 'Yorba Linda', 'Fullerton', 'Tustin', 'Lake Forest', 'San Clemente']; track city) {
+              <span class="city-tag">{{ city }}</span>
+            }
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

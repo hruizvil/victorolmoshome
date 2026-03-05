@@ -1,0 +1,115 @@
+{
+  "hero": {
+    "title": "Remodelaciones en el Condado de Orange — Hechas con Calidad",
+    "subtitle": "Cocina · Baño · Interiores · 20 Años",
+    "ctaButtons": [
+      { "text": "Presupuesto Gratis", "route": "/contact", "type": "primary" },
+      { "text": "Ver Nuestro Trabajo", "route": "/gallery", "type": "secondary" }
+    ]
+  },
+  "whatIsCapoeira": {
+    "title": "Transformando Hogares en Orange County desde 2004",
+    "description": "Victor Olmos Home Renovations es el especialista de confianza en remodelación residencial del Condado de Orange. Fundados en 2004, llevamos más de dos décadas perfeccionando nuestro oficio en cocinas, baños y transformaciones estructurales. Trabajamos exclusivamente con propietarios de viviendas.",
+    "highlights": [
+      "Más de 20 años de experiencia en construcción residencial",
+      "Totalmente licenciados y asegurados en California",
+      "Sirviendo a Irvine, Newport Beach, Anaheim y todo OC",
+      "Proyectos residenciales únicamente — experiencia enfocada",
+      "Instalación de película solar y pequeñas alteraciones disponibles"
+    ]
+  },
+  "benefits": [
+    {
+      "id": "craftsmanship",
+      "icon": "🔨",
+      "title": "Trabajo de Calidad",
+      "description": "Dos décadas de remodelación de precisión significa que su proyecto está construido para durar. Usamos materiales premium en cada trabajo.",
+      "order": 1
+    },
+    {
+      "id": "schedule",
+      "icon": "📅",
+      "title": "Entrega a Tiempo",
+      "description": "Respetamos su hogar y su horario. Los proyectos se planifican meticulosamente y se completan a tiempo.",
+      "order": 2
+    },
+    {
+      "id": "quality",
+      "icon": "⭐",
+      "title": "Materiales Premium",
+      "description": "Desde gabinetes personalizados hasta azulejos importados, solo seleccionamos los mejores materiales que se adaptan a su estilo y presupuesto.",
+      "order": 3
+    },
+    {
+      "id": "licensed",
+      "icon": "🛡️",
+      "title": "Licenciados y Asegurados",
+      "description": "Totalmente licenciados, garantizados y asegurados en California. Manejamos todo el papeleo para que usted no tenga que preocuparse.",
+      "order": 4
+    }
+  ],
+  "classes": {
+    "title": "Lo Que Hacemos",
+    "description": "Remodelación residencial completa en todo el Condado de Orange",
+    "ageGroups": [
+      {
+        "name": "Remodelación de Cocinas",
+        "description": "Transformaciones completas de cocina — gabinetes a medida, encimeras y rediseños de distribución.",
+        "icon": "countertops"
+      },
+      {
+        "name": "Remodelación de Baños",
+        "description": "Renovaciones de baño de lujo incluyendo azulejos a medida, duchas con walk-in y accesorios de diseño.",
+        "icon": "bathtub"
+      },
+      {
+        "name": "Ampliaciones Interiores",
+        "description": "Planos de planta abiertos, adiciones de habitaciones y optimización del espacio para maximizar el potencial de su hogar.",
+        "icon": "open_in_full"
+      },
+      {
+        "name": "Modificaciones Estructurales",
+        "description": "Trabajo estructural seguro y experto, incluyendo remoción de paredes de carga e instalación de vigas.",
+        "icon": "foundation"
+      },
+      {
+        "name": "Instalación de Película Solar",
+        "description": "Tintado residencial para protección UV, reducción de calor y privacidad en todos los tipos de vidrio.",
+        "icon": "window"
+      },
+      {
+        "name": "Pequeñas Alteraciones",
+        "description": "Retoques y trabajos independientes: pintura, reemplazo de barandales, cambio de herrajes y acabados personalizados.",
+        "icon": "handyman"
+      }
+    ]
+  },
+  "whyAbada": {
+    "title": "¿Por Qué Elegir Victor Olmos?",
+    "subtitle": "Expertos en Remodelación de Confianza en Orange County",
+    "description": "Con dos décadas de experiencia transformando hogares en todo el Condado de Orange, hemos construido una reputación basada en calidad, confiabilidad y artesanía.",
+    "stats": [
+      { "value": "20+",  "label": "Años de Experiencia"  },
+      { "value": "500+", "label": "Proyectos Completados" },
+      { "value": "4.9★", "label": "Calificación"         },
+      { "value": "OC",   "label": "Solo Residencial"     }
+    ]
+  },
+  "callToAction": {
+    "title": "¿Listo para Transformar su Hogar?",
+    "description": "Presupuestos gratis · Sin compromiso · Licenciados · Asegurados",
+    "buttonText": "Presupuesto Gratis",
+    "buttonRoute": "/contact",
+    "secondaryText": "Licenciados · Garantizados · Asegurados · Familia desde 2004"
+  },
+  "testimonial": {
+    "quote": "El equipo de Victor transformó nuestra cocina en solo tres semanas. La atención al detalle fue increíble — cada gabinete, cada azulejo, exactamente como lo imaginamos. El mejor contratista con el que hemos trabajado.",
+    "author": "María R., Irvine",
+    "rating": 5
+  },
+  "galleryPreview": [
+    { "title": "Remodelación de Cocina", "location": "Irvine, CA", "category": "kitchen" },
+    { "title": "Renovación de Baño", "location": "Newport Beach, CA", "category": "bathroom" },
+    { "title": "Planta Abierta", "location": "Anaheim Hills, CA", "category": "interior" }
+  ]
+}

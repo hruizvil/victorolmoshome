@@ -1,0 +1,91 @@
+// =========================================================
+// Meridian Home Renovations - App 2 (Abada-Inspired Design)
+// NOTE: @use rules must come first in SCSS
+// =========================================================
+
+// 1. Angular Material @use (must be before any other rules)
+@use '@angular/material' as mat;
+
+// 2. Angular Material theme setup
+$meridian-primary: mat.m2-define-palette(mat.$m2-blue-grey-palette, 800, 600, 900);
+$meridian-accent: mat.m2-define-palette(mat.$m2-light-blue-palette, 700, 500, 900);
+$meridian-warn: mat.m2-define-palette(mat.$m2-red-palette);
+
+$meridian-theme: mat.m2-define-light-theme((
+  color: (
+    primary: $meridian-primary,
+    accent: $meridian-accent,
+    warn: $meridian-warn
+  ),
+  typography: mat.m2-define-typography-config(
+    $font-family: '"Inter", system-ui, sans-serif'
+  ),
+  density: 0
+));
+
+@include mat.core();
+@include mat.all-component-themes($meridian-theme);
+
+// 3. Tailwind directives (after @use)
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+// 4. SCSS Variables (resolved via stylePreprocessorOptions.includePaths in angular.json)
+@import 'variables';
+
+// 5. Global Base
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-primary;
+  color: $text-color;
+  background-color: $white;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: $primary-color;
+  text-decoration: none;
+
+  &:hover {
+    color: $primary-dark;
+  }
+}
+
+.mat-mdc-form-field {
+  width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid $secondary-color;
+  outline-offset: 2px;
+}

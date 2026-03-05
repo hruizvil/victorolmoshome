@@ -1,0 +1,54 @@
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <h1 class="page-hero-title">Our Services</h1>
+    <p class="page-hero-description">Full-service residential remodeling across Orange County. Get in touch for a free, no-obligation estimate.</p>
+  </div>
+</section>
+
+@if (content(); as data) {
+  <section class="services-grid-section">
+    <div class="services-grid-container">
+      <div class="services-compact-grid">
+
+        @for (service of data.services; track service.id) {
+          <article class="service-card-compact">
+
+            <!-- Icon area -->
+            <div class="scc-icon-area">
+              <span class="material-symbols-outlined scc-icon">{{ service.icon }}</span>
+            </div>
+
+            <!-- Content -->
+            <div class="scc-body">
+              <h3 class="scc-title">{{ service.title }}</h3>
+              <p class="scc-desc">{{ service.description }}</p>
+            </div>
+
+            <!-- Footer: price + CTA -->
+            <div class="scc-footer">
+              <span class="scc-price">{{ service.priceRange }}</span>
+              <a routerLink="/contact" class="scc-cta">Get a Quote →</a>
+            </div>
+
+          </article>
+        }
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA -->
+  <section class="services-cta">
+    <div class="services-cta-inner">
+      <h2>Ready to Start Your Project?</h2>
+      <p>Contact us for a free, no-obligation consultation. We serve all of Orange County.</p>
+      <app-button
+        text="Schedule Free Estimate"
+        link="/contact"
+        variant="secondary"
+        size="large">
+      </app-button>
+    </div>
+  </section>
+}

@@ -1,0 +1,131 @@
+@if (content(); as data) {
+
+  <!-- ===================== S1: HERO ===================== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-announcement">{{ schedulingAnnouncement }}</span>
+      <h1 class="hero-title">{{ data.hero.title }}</h1>
+      @if (data.hero.subtitle) {
+        <p class="hero-subtitle">{{ data.hero.subtitle }}</p>
+      }
+      <div class="hero-buttons">
+        @for (btn of data.hero.ctaButtons; track btn.text) {
+          <app-button
+            [text]="btn.text"
+            [link]="btn.route"
+            [variant]="btn.type === 'primary' ? 'primary' : 'secondary'"
+            size="large">
+          </app-button>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== S2: BEFORE / AFTER SLIDER ===================== -->
+  <section class="before-after-section">
+    <div class="before-after-container">
+      <div class="section-header-center">
+        <h2>See the Difference</h2>
+        <p>Real transformations across Orange County</p>
+      </div>
+      <app-before-after-slider
+        beforeSrc="assets/images/bathroom_2026/before_1.jpg"
+        afterSrc="assets/images/bathroom_2026/after_1.jpg"
+        caption="Bathroom Renovation · Orange County, CA">
+      </app-before-after-slider>
+    </div>
+  </section>
+
+  <!-- ===================== S3: SERVICES QUICK GRID ===================== -->
+  <section class="services-quick">
+    <div class="services-quick-container">
+      <div class="section-header-center">
+        <h2>{{ data.classes.title }}</h2>
+        <p>{{ data.classes.description }}</p>
+      </div>
+      <div class="services-quick-grid">
+        @for (service of data.classes.ageGroups; track service.name) {
+          <a class="sq-card" routerLink="/services">
+            <div class="sq-icon">
+              <span class="material-symbols-outlined">{{ service.icon }}</span>
+            </div>
+            <h3 class="sq-name">{{ service.name }}</h3>
+            <p class="sq-desc">{{ service.description }}</p>
+            <span class="sq-link">Details →</span>
+          </a>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== S4: GALLERY STRIP ===================== -->
+  @if (data.galleryPreview && data.galleryPreview.length) {
+    <section class="gallery-strip">
+      <div class="gallery-strip-container">
+        <div class="section-header-center">
+          <h2>Recent Work</h2>
+        </div>
+        <div class="gallery-strip-grid">
+          @for (item of data.galleryPreview; track item.title) {
+            <div class="gs-card gs-card-{{ item.category }}">
+              <div class="gs-placeholder"></div>
+              <div class="gs-info">
+                <span class="gs-category-badge">{{ item.category }}</span>
+                <span class="gs-title">{{ item.title }}</span>
+                <span class="gs-location">{{ item.location }}</span>
+              </div>
+            </div>
+          }
+        </div>
+        <div class="gallery-strip-cta">
+          <a routerLink="/gallery" class="gallery-strip-link">View Full Gallery →</a>
+        </div>
+      </div>
+    </section>
+  }
+
+  <!-- ===================== S5: STATS + TESTIMONIAL ===================== -->
+  <section class="stats-testimonial">
+    <div class="stats-testimonial-container">
+
+      <!-- Stats -->
+      <div class="stats-block">
+        <h2 class="stats-heading">{{ data.whyAbada.title }}</h2>
+        <div class="stats-grid">
+          @for (stat of data.whyAbada.stats; track stat.label) {
+            <div class="stat">
+              <div class="stat-value">{{ stat.value }}</div>
+              <div class="stat-label">{{ stat.label }}</div>
+            </div>
+          }
+        </div>
+      </div>
+
+      <!-- Testimonial -->
+      @if (data.testimonial) {
+        <div class="testimonial-block">
+          <div class="stars">★★★★★</div>
+          <blockquote class="testimonial-quote">"{{ data.testimonial.quote }}"</blockquote>
+          <cite class="testimonial-author">— {{ data.testimonial.author }}</cite>
+        </div>
+      }
+
+    </div>
+  </section>
+
+  <!-- ===================== S6: CTA BANNER ===================== -->
+  <section class="cta-banner">
+    <div class="cta-banner-container">
+      <h2 class="cta-banner-title">{{ data.callToAction.title }}</h2>
+      <p class="cta-banner-desc">{{ data.callToAction.description }}</p>
+      <a href="tel:+17145550192" class="cta-phone">(714) 555-0192</a>
+      <app-button
+        [text]="data.callToAction.buttonText"
+        [link]="data.callToAction.buttonRoute"
+        variant="secondary"
+        size="large">
+      </app-button>
+    </div>
+  </section>
+
+}
