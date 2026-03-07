@@ -164,5 +164,13 @@
       "projectYear": 2022,
       "location": "Costa Mesa, CA"
     }
-  ]
+  ],
+  "pageTitle": "Real Transformations Across Orange County",
+  "pageDescription": "Over 500 completed remodeling projects across Orange County. Browse our work and imagine what's possible for your home.",
+  "noResults": "No projects found in this category.",
+  "cta": {
+    "title": "Start Your Project Today",
+    "description": "Ready to transform your home? Get a free estimate from Orange County's most trusted remodeling team.",
+    "btnLabel": "Get a Free Estimate"
+  }
 }

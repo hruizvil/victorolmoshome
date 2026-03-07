@@ -92,5 +92,11 @@
       "priceRange": "$300 – $5,000",
       "icon": "handyman"
     }
-  ]
+  ],
+  "cardLinkLabel": "Solicitar Cotización →",
+  "cta": {
+    "title": "¿Listo para Comenzar su Proyecto?",
+    "description": "Contáctenos para una consulta gratuita y sin compromiso. Servimos todo el Condado de Orange.",
+    "btnLabel": "Agendar Estimado Gratis"
+  }
 }

@@ -111,5 +111,15 @@
     { "title": "Remodelación de Cocina", "location": "Irvine, CA", "category": "kitchen" },
     { "title": "Renovación de Baño", "location": "Newport Beach, CA", "category": "bathroom" },
     { "title": "Planta Abierta", "location": "Anaheim Hills, CA", "category": "interior" }
-  ]
+  ],
+  "beforeAfter": {
+    "title": "Vea la Diferencia",
+    "subtitle": "Transformaciones reales en el Condado de Orange",
+    "caption": "Remodelación de Baño · Condado de Orange, CA"
+  },
+  "servicesLinkLabel": "Detalles →",
+  "galleryStrip": {
+    "title": "Trabajos Recientes",
+    "viewAllLabel": "Ver Galería Completa →"
+  }
 }

@@ -25,5 +25,21 @@
     { "year": "2012", "event": "Completamos el proyecto número 100 de remodelación de cocina" },
     { "year": "2018", "event": "Reconocidos como Mejor Contratista de OC por asociación local" },
     { "year": "2024", "event": "Más de 500 proyectos completados y seguimos creciendo" }
-  ]
+  ],
+  "storyTitle": "Nuestra Historia",
+  "storyStats": [
+    { "value": "20+",  "label": "Años en el Negocio"     },
+    { "value": "500+", "label": "Proyectos Completados"  },
+    { "value": "100%", "label": "Enfoque Residencial"    }
+  ],
+  "placeholderText": "Equipo Victor Olmos · Est. 2004",
+  "valuesTitle": "Nuestros Valores",
+  "valuesSubtitle": "Los principios que guían cada proyecto, cada cliente, cada día.",
+  "timelineTitle": "Nuestro Camino",
+  "timelineSubtitle": "Hitos clave en 20 años de construcción en el Condado de Orange.",
+  "cta": {
+    "title": "Construyamos Algo Juntos",
+    "description": "Con 20 años de experiencia y más de 500 proyectos completados, Victor Olmos está listo para transformar su hogar en el Condado de Orange.",
+    "btnLabel": "Obtener Presupuesto Gratis"
+  }
 }

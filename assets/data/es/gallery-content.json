@@ -164,5 +164,13 @@
       "projectYear": 2022,
       "location": "Costa Mesa, CA"
     }
-  ]
+  ],
+  "pageTitle": "Transformaciones Reales en el Condado de Orange",
+  "pageDescription": "Más de 500 proyectos de remodelación completados en el Condado de Orange. Vea nuestro trabajo e imagine lo que es posible para su hogar.",
+  "noResults": "No se encontraron proyectos en esta categoría.",
+  "cta": {
+    "title": "Comience Su Proyecto Hoy",
+    "description": "¿Listo para transformar su hogar? Obtenga un estimado gratuito del equipo de remodelación más confiable del Condado de Orange.",
+    "btnLabel": "Obtener Presupuesto Gratis"
+  }
 }

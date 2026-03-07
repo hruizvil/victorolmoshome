@@ -1,0 +1,80 @@
+{
+  "pageTitle": "Get a Free Estimate",
+  "pageDescription": "Tell us about your project and we'll be in touch within one business day with a detailed consultation plan.",
+  "form": {
+    "title": "Project Inquiry",
+    "subtitle": "All fields are required. We never share your information.",
+    "labels": {
+      "name": "Full Name",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "service": "Service Interested In",
+      "description": "Project Description",
+      "preferredContact": "Preferred Contact Method",
+      "timeline": "Project Timeline"
+    },
+    "placeholders": {
+      "name": "Jane Smith",
+      "phone": "(714) 555-0100",
+      "email": "jane@example.com",
+      "service": "Select a service...",
+      "description": "Describe your project — what you'd like to change, your goals, any specific requirements or inspiration...",
+      "timeline": "When are you hoping to start?"
+    },
+    "radio": {
+      "phone": "Phone",
+      "email": "Email",
+      "either": "Either"
+    },
+    "errors": {
+      "name": "Please enter your full name (at least 2 characters).",
+      "phone": "Please enter a valid phone number.",
+      "email": "Please enter a valid email address.",
+      "service": "Please select a service.",
+      "description": "Please describe your project (at least 20 characters).",
+      "timeline": "Please select your preferred timeline."
+    },
+    "submit": "Request Free Estimate",
+    "sending": "Sending...",
+    "success": {
+      "title": "Thank you, we received your inquiry!",
+      "body": "A member of our team will contact you within one business day to schedule your free consultation."
+    },
+    "error": {
+      "title": "Something went wrong.",
+      "body": "Please try again or call us directly at"
+    }
+  },
+  "serviceOptions": [
+    { "value": "kitchen",     "label": "Kitchen Remodeling"            },
+    { "value": "bathroom",    "label": "Bathroom Remodeling"           },
+    { "value": "interior",    "label": "Interior Expansions"           },
+    { "value": "structural",  "label": "Structural Modifications"      },
+    { "value": "window-film", "label": "Window Film Installation"      },
+    { "value": "alterations", "label": "Small Alterations & Finishing" },
+    { "value": "multiple",    "label": "Multiple Services"             },
+    { "value": "other",       "label": "Other / Not Sure"              }
+  ],
+  "timelineOptions": [
+    { "value": "asap",     "label": "As soon as possible"       },
+    { "value": "1-3",      "label": "1 – 3 months"              },
+    { "value": "3-6",      "label": "3 – 6 months"              },
+    { "value": "6-12",     "label": "6 – 12 months"             },
+    { "value": "planning", "label": "Just planning / exploring" }
+  ],
+  "info": {
+    "title": "Contact Information",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Business Hours",
+    "serviceArea": "Service Area",
+    "license": "CA Contractor License",
+    "hoursValue": "Monday – Friday: 7am – 6pm",
+    "serviceAreaValue": "All of Orange County, CA",
+    "licenseValue": "#1234567 — Licensed, Bonded & Insured"
+  },
+  "areas": {
+    "title": "Cities We Serve",
+    "cities": ["Irvine", "Newport Beach", "Anaheim", "Huntington Beach", "Costa Mesa", "Mission Viejo", "Laguna Niguel", "Yorba Linda", "Fullerton", "Tustin", "Lake Forest", "San Clemente"]
+  }
+}

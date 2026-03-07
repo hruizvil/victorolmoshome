@@ -111,5 +111,15 @@
     { "title": "Kitchen Remodel", "location": "Irvine, CA", "category": "kitchen" },
     { "title": "Bathroom Renovation", "location": "Newport Beach, CA", "category": "bathroom" },
     { "title": "Open Floor Plan", "location": "Anaheim Hills, CA", "category": "interior" }
-  ]
+  ],
+  "beforeAfter": {
+    "title": "See the Difference",
+    "subtitle": "Real transformations across Orange County",
+    "caption": "Bathroom Renovation · Orange County, CA"
+  },
+  "servicesLinkLabel": "Details →",
+  "galleryStrip": {
+    "title": "Recent Work",
+    "viewAllLabel": "View Full Gallery →"
+  }
 }

@@ -92,5 +92,11 @@
       "priceRange": "$300 – $5,000",
       "icon": "handyman"
     }
-  ]
+  ],
+  "cardLinkLabel": "Get a Quote →",
+  "cta": {
+    "title": "Ready to Start Your Project?",
+    "description": "Contact us for a free, no-obligation consultation. We serve all of Orange County.",
+    "btnLabel": "Schedule Free Estimate"
+  }
 }

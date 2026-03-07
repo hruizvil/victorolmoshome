@@ -20,5 +20,6 @@
     { "id": "houzz",     "label": "Houzz",     "url": "#", "icon": "h" },
     { "id": "instagram", "label": "Instagram", "url": "#", "icon": "i" },
     { "id": "facebook",  "label": "Facebook",  "url": "#", "icon": "f" }
-  ]
+  ],
+  "ctaLabel": "Presupuesto Gratis"
 }
